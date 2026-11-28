@@ -5,3 +5,10 @@ __pycache__/
 .env
 .env.*
 .DS_Store
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
